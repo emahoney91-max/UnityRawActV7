@@ -1,0 +1,15 @@
+
+using UnityEngine;
+
+public class DanielPracticeScript : MonoBehaviour
+{
+    void Start()
+    {
+        Debug.Log("Hello from Unity!");
+    }
+
+    void Update()
+    {
+        
+    }
+}
